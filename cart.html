@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ hàng - Tư Nhẫn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">🍼 <span>Tiệm Tã Sữa Tư Nhẫn</span></div>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="products.html">Sản phẩm</a>
+    <a href="cart.html">Giỏ hàng</a>
+    <a href="contact.html">Liên hệ</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Giỏ hàng của bạn</h2>
+  <table id="cart-table">
+    <thead>
+      <tr>
+        <th>Tên sản phẩm</th>
+        <th>Giá</th>
+        <th>Số lượng</th>
+        <th>Thành tiền</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <h3 id="total"></h3>
+</main>
+
+<footer>
+  <p>© 2025 Tiệm Tã Sữa Tư Nhẫn</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  loadCart();
+</script>
+</body>
+</html>
